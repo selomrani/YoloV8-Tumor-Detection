@@ -18,6 +18,7 @@ dependencies = [
     "pathlib>=1.0.1",
     "python-multipart>=0.0.34",
     "seaborn>=0.13.2",
+    "streamlit>=1.49.0",
     "supervision>=0.31.2",
     "tqdm>=4.70.1",
     "ultralytics>=8.4.189",
