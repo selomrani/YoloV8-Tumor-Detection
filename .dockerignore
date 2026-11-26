@@ -1,0 +1,12 @@
+.git
+.idea
+.venv
+__pycache__
+*.pyc
+Data
+runs
+mlruns
+dist
+Notebooks
+*.pt
+*.pth
